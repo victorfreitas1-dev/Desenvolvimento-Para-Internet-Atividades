@@ -1,0 +1,64 @@
+body {
+    background-color: gainsboro;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: seagreen;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#conta {
+    color: darkslategray;
+    background-color: aliceblue;
+    display: grid;
+    width: 230px;
+    padding: 10px;
+    margin: 0 auto;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+#operacoes {
+    max-width: 300px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.operacao-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.operacao {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+input[type="number"] {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+button {
+    padding: 10px;
+    background-color: seagreen;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #2e8b57;
+}
+
+
+

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <h1>CAIXA ELETRONICO</h1> 
+    <div id="conta">
+        <p>BEM VINDO SR. ED SHEERAN</p>
+        <P>CONTA: 00000-1 AGENCIA: 01</P>
+    </div>
+    <section id="operacoes">
+        <p>SELECIONE A OPERAÇÃO SEGUINTE:</p>
+        <div class="operacao-container">
+            <div class="operacao">
+                <input type="number" id="valorSaque" placeholder="Digite o valor para saque">
+                <button onclick="realizarSaque()">SACAR</button>
+            </div>
+            <div class="operacao">
+                <input type="number" id="valorDeposito" placeholder="Digite o valor para depósito">
+                <button onclick="realizarDeposito()">DEPOSITAR</button>
+            </div>
+            <div class="operacao">
+                <button onclick="consultarSaldo()">CONSULTAR SALDO</button>
+            </div>
+        </div>
+    </section>
+</body>
+<script src="./script.js"></script>
+</html>
